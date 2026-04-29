@@ -1,0 +1,23 @@
+{
+  "_instructions": "Rate each resume (by filename) for each JD on a 0-3 scale: 0=not relevant, 1=slightly relevant, 2=relevant, 3=highly relevant",
+  "software_engineer": {
+    "sample_resume_01.txt": 3,
+    "sample_resume_02.txt": 1
+  },
+  "data_scientist": {
+    "sample_resume_01.txt": 2,
+    "sample_resume_02.txt": 3
+  },
+  "marketing_manager": {
+    "sample_resume_01.txt": 0,
+    "sample_resume_02.txt": 1
+  },
+  "hr_executive": {
+    "sample_resume_01.txt": 0,
+    "sample_resume_02.txt": 0
+  },
+  "finance_analyst": {
+    "sample_resume_01.txt": 1,
+    "sample_resume_02.txt": 2
+  }
+}

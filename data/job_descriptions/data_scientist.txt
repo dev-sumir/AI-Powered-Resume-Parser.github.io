@@ -1,0 +1,16 @@
+We are hiring a Data Scientist with 3+ years of experience in machine learning and statistical modelling.
+
+Required Skills: Python, R, Scikit-learn, TensorFlow, PyTorch, SQL, Pandas, NumPy, data visualisation
+Required Education: Master's degree in Data Science, Statistics, Mathematics, or related field
+Required Experience: 3 years in data science or applied ML roles
+
+Responsibilities:
+- Build and deploy predictive models
+- Conduct EDA and feature engineering on large datasets
+- Work with Big Data tools (Spark, Hadoop)
+- Present insights to non-technical stakeholders
+
+Nice to have:
+- PhD in a quantitative field
+- Experience with NLP or computer vision
+- Knowledge of MLflow or similar MLOps platforms

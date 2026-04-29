@@ -1,0 +1,27 @@
+Raj Patel
+raj.patel@datascience.io | +91-98765-43210
+
+SUMMARY
+Data Scientist with 3 years of experience in machine learning, statistical modelling, and big data analytics.
+
+EDUCATION
+Master of Science in Data Science, IIT Bombay, 2021
+Bachelor of Science in Statistics, University of Delhi, 2019
+
+EXPERIENCE
+Data Scientist, Infosys Ltd, 2021 - 2024 (3 years)
+- Built and deployed 10+ ML models including churn prediction and recommendation systems
+- Performed EDA and feature engineering on datasets with 50M+ rows using Pandas and Spark
+- Created interactive dashboards in Tableau and PowerBI
+
+Data Analyst Intern, Wipro Technologies, 2020 - 2021 (1 year)
+- Analysed customer behaviour data using SQL and Python
+
+SKILLS
+Python, R, Scikit-learn, TensorFlow, PyTorch, Pandas, NumPy, SQL, Spark, Hadoop,
+Tableau, PowerBI, Excel, Matplotlib, Seaborn, Deep Learning, NLP, Computer Vision
+
+CERTIFICATIONS
+Google Professional Data Engineer
+Microsoft Azure Data Scientist Associate
+TensorFlow Developer Certificate

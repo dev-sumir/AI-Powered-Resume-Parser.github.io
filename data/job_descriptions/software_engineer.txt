@@ -1,0 +1,16 @@
+We are looking for a Senior Software Engineer with 5+ years of experience in backend development.
+
+Required Skills: Python, Java, Kubernetes, Docker, AWS, microservices, REST APIs, SQL
+Required Education: Bachelor's degree or higher in Computer Science or related field
+Required Experience: 5 years of professional software engineering experience
+
+Responsibilities:
+- Design and implement scalable backend services
+- Lead code reviews and mentor junior engineers
+- Work with cloud infrastructure (AWS / GCP)
+- Collaborate with cross-functional teams in Agile sprints
+
+Nice to have:
+- Experience with machine learning pipelines
+- Knowledge of Terraform or infrastructure as code
+- Open-source contributions

@@ -1,0 +1,32 @@
+.bars {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 200px;
+}
+.row {
+  display: grid;
+  grid-template-columns: 140px 1fr 46px;
+  align-items: center;
+  gap: 10px;
+}
+.rowLabel { font-size: 0.83rem; color: var(--muted); }
+.rowVal   { font-size: 0.83rem; font-weight: 700; text-align: right; }
+
+.track {
+  height: 8px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 4px;
+  overflow: hidden;
+}
+.fill {
+  height: 100%;
+  width: 0;
+  border-radius: 4px;
+  transition: width 1s cubic-bezier(0.4,0,0.2,1);
+}
+.cosine { background: linear-gradient(90deg, #6c63ff, #9b55f5); }
+.skills { background: linear-gradient(90deg, #00d2c6, #00e8d6); }
+.exp    { background: linear-gradient(90deg, #f5a623, #ffd000); }
+.edu    { background: linear-gradient(90deg, #ff6b6b, #ff8c8c); }

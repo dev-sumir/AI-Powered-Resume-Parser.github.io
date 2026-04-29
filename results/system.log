@@ -1,0 +1,196 @@
+2026-04-21 21:00:13 | INFO     | preprocessing | Downloading NLTK resource: punkt
+2026-04-21 21:00:15 | INFO     | preprocessing | Downloading NLTK resource: punkt_tab
+2026-04-21 21:00:16 | INFO     | preprocessing | Downloading NLTK resource: stopwords
+2026-04-21 21:00:16 | INFO     | preprocessing | Downloading NLTK resource: wordnet
+2026-04-21 21:00:17 | INFO     | preprocessing | Downloading NLTK resource: averaged_perceptron_tagger
+2026-04-21 21:00:18 | INFO     | preprocessing | Downloading NLTK resource: averaged_perceptron_tagger_eng
+2026-04-21 21:00:55 | INFO     | flask.app | Starting Flask app on 0.0.0.0:5000
+2026-04-21 21:00:57 | INFO     | preprocessing | Downloading NLTK resource: wordnet
+2026-04-21 21:00:58 | INFO     | flask.app | Starting Flask app on 0.0.0.0:5000
+2026-04-21 21:01:36 | INFO     | ingestion | Ingesting 'dde7c6c0311b4eed9e591507a66f870e.pdf'  (format=pdf)
+2026-04-21 21:01:38 | INFO     | ingestion |   → pages=1  words=277  chars=2075
+2026-04-21 21:01:40 | DEBUG    | preprocessing | preprocess: raw_tokens=358  after_filter=234  lemmatised=234
+2026-04-21 21:01:40 | WARNING  | ner.model | Base model 'en_core_web_sm' not found – using blank model.
+2026-04-21 21:01:40 | INFO     | ner.model | NER extract done – name='SUMIR MALHOTRA'  skills=10  experience=0  education=0
+2026-04-21 21:01:40 | INFO     | ranking.ranker | Computing cosine similarities for 1 candidates …
+2026-04-21 21:01:40 | INFO     | ranking.similarity | Batch cosine: 1 resumes  –  mean=0.0388  max=0.0388  min=0.0388
+2026-04-21 21:01:40 | DEBUG    | ranking.scoring | Skills: matched=3 / required=4  → score=0.7500
+2026-04-21 21:01:40 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-21 21:01:40 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.750  exp=1.000  edu=1.000  → weighted=0.8875
+2026-04-21 21:01:40 | INFO     | ranking.ranker | Rank  1 | dde7c6c0311b4eed9e591507a66f87 | cosine=0.039  weighted=0.887  final=0.4632
+2026-04-21 22:12:49 | INFO     | preprocessing | Downloading NLTK resource: wordnet
+2026-04-21 22:12:50 | INFO     | flask.app | Starting Flask app on 0.0.0.0:5000
+2026-04-21 22:51:58 | INFO     | ingestion | Ingesting 'f4ff8d5ca617432c809154e3b49bd801.pdf'  (format=pdf)
+2026-04-21 22:51:59 | INFO     | ingestion |   → pages=1  words=277  chars=2075
+2026-04-21 22:52:01 | DEBUG    | preprocessing | preprocess: raw_tokens=358  after_filter=234  lemmatised=234
+2026-04-21 22:52:01 | WARNING  | ner.model | Base model 'en_core_web_sm' not found – using blank model.
+2026-04-21 22:52:01 | INFO     | ner.model | NER extract done – name='SUMIR MALHOTRA'  skills=10  experience=0  education=0
+2026-04-21 22:52:01 | INFO     | ranking.ranker | Computing cosine similarities for 1 candidates …
+2026-04-21 22:52:01 | INFO     | ranking.similarity | Batch cosine: 1 resumes  –  mean=0.0388  max=0.0388  min=0.0388
+2026-04-21 22:52:01 | DEBUG    | ranking.scoring | Skills: matched=2 / required=3  → score=0.6667
+2026-04-21 22:52:01 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-21 22:52:01 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.667  exp=1.000  edu=1.000  → weighted=0.8500
+2026-04-21 22:52:01 | INFO     | ranking.ranker | Rank  1 | f4ff8d5ca617432c809154e3b49bd8 | cosine=0.039  weighted=0.850  final=0.4444
+2026-04-21 22:53:21 | INFO     | ingestion | Ingesting '8c070d64855340d384e988c58ef44335.pdf'  (format=pdf)
+2026-04-21 22:53:21 | INFO     | ingestion |   → pages=1  words=371  chars=2896
+2026-04-21 22:53:21 | DEBUG    | preprocessing | preprocess: raw_tokens=453  after_filter=311  lemmatised=311
+2026-04-21 22:53:21 | INFO     | ner.model | NER extract done – name='LAVANYA SOOD'  skills=12  experience=0  education=0
+2026-04-21 22:53:21 | INFO     | ranking.ranker | Computing cosine similarities for 1 candidates …
+2026-04-21 22:53:21 | INFO     | ranking.similarity | Batch cosine: 1 resumes  –  mean=0.0113  max=0.0113  min=0.0113
+2026-04-21 22:53:21 | DEBUG    | ranking.scoring | Skills: matched=2 / required=3  → score=0.6667
+2026-04-21 22:53:21 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-21 22:53:21 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.667  exp=1.000  edu=1.000  → weighted=0.8500
+2026-04-21 22:53:21 | INFO     | ranking.ranker | Rank  1 | 8c070d64855340d384e988c58ef443 | cosine=0.011  weighted=0.850  final=0.4306
+2026-04-21 22:54:16 | INFO     | ingestion | Ingesting '27713f7cc7cf4f06b2a57fd4375dfbe7.pdf'  (format=pdf)
+2026-04-21 22:54:16 | INFO     | ingestion |   → pages=1  words=371  chars=2896
+2026-04-21 22:54:16 | DEBUG    | preprocessing | preprocess: raw_tokens=453  after_filter=311  lemmatised=311
+2026-04-21 22:54:16 | INFO     | ner.model | NER extract done – name='LAVANYA SOOD'  skills=12  experience=0  education=0
+2026-04-21 22:54:16 | INFO     | ingestion | Ingesting '97607064b2f44248a63650f46bdf8f3a.pdf'  (format=pdf)
+2026-04-21 22:54:16 | INFO     | ingestion |   → pages=1  words=277  chars=2075
+2026-04-21 22:54:16 | DEBUG    | preprocessing | preprocess: raw_tokens=358  after_filter=234  lemmatised=234
+2026-04-21 22:54:16 | INFO     | ner.model | NER extract done – name='SUMIR MALHOTRA'  skills=10  experience=0  education=0
+2026-04-21 22:54:16 | INFO     | ranking.ranker | Computing cosine similarities for 2 candidates …
+2026-04-21 22:54:16 | INFO     | ranking.similarity | Batch cosine: 2 resumes  –  mean=0.0190  max=0.0295  min=0.0084
+2026-04-21 22:54:16 | DEBUG    | ranking.scoring | Skills: matched=2 / required=3  → score=0.6667
+2026-04-21 22:54:16 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-21 22:54:16 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.667  exp=1.000  edu=1.000  → weighted=0.8500
+2026-04-21 22:54:16 | DEBUG    | ranking.scoring | Skills: matched=2 / required=3  → score=0.6667
+2026-04-21 22:54:16 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-21 22:54:16 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.667  exp=1.000  edu=1.000  → weighted=0.8500
+2026-04-21 22:54:16 | INFO     | ranking.ranker | Rank  1 | 97607064b2f44248a63650f46bdf8f | cosine=0.029  weighted=0.850  final=0.4397
+2026-04-21 22:54:16 | INFO     | ranking.ranker | Rank  2 | 27713f7cc7cf4f06b2a57fd4375dfb | cosine=0.008  weighted=0.850  final=0.4292
+2026-04-22 12:42:44 | INFO     | preprocessing | Downloading NLTK resource: wordnet
+2026-04-22 12:42:49 | INFO     | flask.app | Starting Flask app on 0.0.0.0:5000
+2026-04-22 12:42:51 | INFO     | preprocessing | Downloading NLTK resource: wordnet
+2026-04-22 12:42:55 | INFO     | flask.app | Starting Flask app on 0.0.0.0:5000
+2026-04-22 12:42:56 | INFO     | ingestion | Ingesting '346038cec45943fa8f7e1897e97304a4.pdf'  (format=pdf)
+2026-04-22 12:42:56 | INFO     | ingestion |   → pages=1  words=277  chars=2075
+2026-04-22 12:43:00 | DEBUG    | preprocessing | preprocess: raw_tokens=358  after_filter=234  lemmatised=234
+2026-04-22 12:43:00 | WARNING  | ner.model | Base model 'en_core_web_sm' not found – using blank model.
+2026-04-22 12:43:01 | INFO     | ner.model | NER extract done – name='SUMIR MALHOTRA'  skills=10  experience=0  education=0
+2026-04-22 12:43:01 | INFO     | ingestion | Ingesting '99db1601c28845788ae25a46fc6c258e.pdf'  (format=pdf)
+2026-04-22 12:43:01 | INFO     | ingestion |   → pages=1  words=371  chars=2896
+2026-04-22 12:43:01 | DEBUG    | preprocessing | preprocess: raw_tokens=453  after_filter=311  lemmatised=311
+2026-04-22 12:43:01 | INFO     | ner.model | NER extract done – name='LAVANYA SOOD'  skills=12  experience=0  education=0
+2026-04-22 12:43:01 | INFO     | ranking.ranker | Computing cosine similarities for 2 candidates …
+2026-04-22 12:43:01 | INFO     | ranking.similarity | Batch cosine: 2 resumes  –  mean=0.0190  max=0.0295  min=0.0084
+2026-04-22 12:43:01 | DEBUG    | ranking.scoring | Skills: matched=2 / required=3  → score=0.6667
+2026-04-22 12:43:01 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-22 12:43:01 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.667  exp=1.000  edu=1.000  → weighted=0.8500
+2026-04-22 12:43:01 | DEBUG    | ranking.scoring | Skills: matched=2 / required=3  → score=0.6667
+2026-04-22 12:43:01 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-22 12:43:01 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.667  exp=1.000  edu=1.000  → weighted=0.8500
+2026-04-22 12:43:01 | INFO     | ranking.ranker | Rank  1 | 346038cec45943fa8f7e1897e97304 | cosine=0.029  weighted=0.850  final=0.4397
+2026-04-22 12:43:01 | INFO     | ranking.ranker | Rank  2 | 99db1601c28845788ae25a46fc6c25 | cosine=0.008  weighted=0.850  final=0.4292
+2026-04-29 23:56:01 | INFO     | preprocessing | Downloading NLTK resource: wordnet
+2026-04-29 23:56:19 | INFO     | preprocessing | Downloading NLTK resource: wordnet
+2026-04-29 23:56:19 | INFO     | run_evaluation | Starting NER evaluation …
+2026-04-29 23:56:19 | INFO     | evaluator.ner | Loaded 2 ground-truth records from C:\Users\Sumir\Desktop\research paper\system\data\annotated
+2026-04-29 23:56:19 | WARNING  | ner.model | Base model 'en_core_web_sm' not found – using blank model.
+2026-04-29 23:56:19 | INFO     | ner.model | NER extract done – name='Jane Smith'  skills=8  experience=0  education=0
+2026-04-29 23:56:19 | INFO     | ner.model | NER extract done – name='Raj Patel'  skills=8  experience=0  education=0
+2026-04-29 23:56:19 | INFO     | metrics_logger | Created metrics workbook: C:\Users\Sumir\Desktop\research paper\system\results\metrics.xlsx
+2026-04-29 23:56:19 | INFO     | metrics_logger | Logged 7 NER result rows to C:\Users\Sumir\Desktop\research paper\system\results\metrics.xlsx
+2026-04-29 23:57:13 | INFO     | preprocessing | Downloading NLTK resource: wordnet
+2026-04-29 23:57:13 | INFO     | run_evaluation | Starting NER evaluation …
+2026-04-29 23:57:13 | INFO     | evaluator.ner | Loaded 2 ground-truth records from C:\Users\Sumir\Desktop\research paper\system\data\annotated
+2026-04-29 23:57:13 | INFO     | ner.model | Loaded fallback spaCy model: en_core_web_sm
+2026-04-29 23:57:13 | INFO     | ner.model | NER extract done – name='Jane Smith'  skills=8  experience=6  education=0
+2026-04-29 23:57:13 | INFO     | ner.model | NER extract done – name='Raj Patel'  skills=8  experience=6  education=0
+2026-04-29 23:57:13 | ERROR    | metrics_logger | append_ner_results failed: [Errno 13] Permission denied: 'C:\\Users\\Sumir\\Desktop\\research paper\\system\\results\\metrics.xlsx'
+2026-04-29 23:57:13 | ERROR    | run_evaluation | NER evaluation failed: [Errno 13] Permission denied: 'C:\\Users\\Sumir\\Desktop\\research paper\\system\\results\\metrics.xlsx'
+2026-04-30 00:45:29 | INFO     | preprocessing | Downloading NLTK resource: wordnet
+2026-04-30 00:45:31 | INFO     | flask.app | Starting Flask app on 0.0.0.0:5000
+2026-04-30 00:45:32 | INFO     | preprocessing | Downloading NLTK resource: wordnet
+2026-04-30 00:45:33 | INFO     | flask.app | Starting Flask app on 0.0.0.0:5000
+2026-04-30 00:48:10 | INFO     | ingestion | Ingesting 'c1a4f3a733924af1a1aa2b22c39c9517.pdf'  (format=pdf)
+2026-04-30 00:48:12 | INFO     | ingestion |   → pages=1  words=371  chars=2896
+2026-04-30 00:48:14 | DEBUG    | preprocessing | preprocess: raw_tokens=453  after_filter=311  lemmatised=311
+2026-04-30 00:48:14 | INFO     | ner.model | Loaded fallback spaCy model: en_core_web_sm
+2026-04-30 00:48:14 | INFO     | ner.model | NER extract done – name='LAVANYA SOOD'  skills=12  experience=13  education=0
+2026-04-30 00:48:14 | INFO     | ranking.ranker | Computing cosine similarities for 1 candidates …
+2026-04-30 00:48:14 | INFO     | ranking.similarity | Batch cosine: 1 resumes  –  mean=0.0113  max=0.0113  min=0.0113
+2026-04-30 00:48:14 | DEBUG    | ranking.scoring | Skills: matched=0 / required=2  → score=0.0000
+2026-04-30 00:48:14 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-30 00:48:14 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.000  exp=1.000  edu=1.000  → weighted=0.5500
+2026-04-30 00:48:14 | INFO     | ranking.ranker | Rank  1 | c1a4f3a733924af1a1aa2b22c39c95 | cosine=0.011  weighted=0.550  final=0.2806
+2026-04-30 00:49:34 | INFO     | ingestion | Ingesting '835a000e58f84fb6aa12e4a57a64006f.pdf'  (format=pdf)
+2026-04-30 00:49:34 | INFO     | ingestion |   → pages=1  words=371  chars=2896
+2026-04-30 00:49:34 | DEBUG    | preprocessing | preprocess: raw_tokens=453  after_filter=311  lemmatised=311
+2026-04-30 00:49:34 | INFO     | ner.model | NER extract done – name='LAVANYA SOOD'  skills=12  experience=13  education=0
+2026-04-30 00:49:34 | INFO     | ingestion | Ingesting 'ec20edf8735542e390e306bf13ec43af.pdf'  (format=pdf)
+2026-04-30 00:49:34 | INFO     | ingestion |   → pages=1  words=277  chars=2075
+2026-04-30 00:49:34 | DEBUG    | preprocessing | preprocess: raw_tokens=358  after_filter=234  lemmatised=234
+2026-04-30 00:49:34 | INFO     | ner.model | NER extract done – name='Ek Aaas Special School'  skills=10  experience=19  education=0
+2026-04-30 00:49:34 | INFO     | ranking.ranker | Computing cosine similarities for 2 candidates …
+2026-04-30 00:49:34 | INFO     | ranking.similarity | Batch cosine: 2 resumes  –  mean=0.0190  max=0.0295  min=0.0084
+2026-04-30 00:49:34 | DEBUG    | ranking.scoring | Skills: matched=1 / required=4  → score=0.2500
+2026-04-30 00:49:34 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-30 00:49:34 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.250  exp=1.000  edu=1.000  → weighted=0.6625
+2026-04-30 00:49:34 | DEBUG    | ranking.scoring | Skills: matched=1 / required=4  → score=0.2500
+2026-04-30 00:49:34 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-30 00:49:34 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.250  exp=1.000  edu=1.000  → weighted=0.6625
+2026-04-30 00:49:34 | INFO     | ranking.ranker | Rank  1 | ec20edf8735542e390e306bf13ec43 | cosine=0.029  weighted=0.662  final=0.3460
+2026-04-30 00:49:34 | INFO     | ranking.ranker | Rank  2 | 835a000e58f84fb6aa12e4a57a6400 | cosine=0.008  weighted=0.662  final=0.3355
+2026-04-30 00:49:49 | INFO     | ingestion | Ingesting 'edfbc028a05a46f9a48237e045eabac0.pdf'  (format=pdf)
+2026-04-30 00:49:49 | INFO     | ingestion |   → pages=1  words=371  chars=2896
+2026-04-30 00:49:49 | DEBUG    | preprocessing | preprocess: raw_tokens=453  after_filter=311  lemmatised=311
+2026-04-30 00:49:49 | INFO     | ner.model | NER extract done – name='LAVANYA SOOD'  skills=12  experience=13  education=0
+2026-04-30 00:49:49 | INFO     | ingestion | Ingesting 'fd0fb912859141e595ea308a17895971.pdf'  (format=pdf)
+2026-04-30 00:49:49 | INFO     | ingestion |   → pages=1  words=277  chars=2075
+2026-04-30 00:49:49 | DEBUG    | preprocessing | preprocess: raw_tokens=358  after_filter=234  lemmatised=234
+2026-04-30 00:49:49 | INFO     | ner.model | NER extract done – name='Ek Aaas Special School'  skills=10  experience=19  education=0
+2026-04-30 00:49:49 | INFO     | ranking.ranker | Computing cosine similarities for 2 candidates …
+2026-04-30 00:49:49 | INFO     | ranking.similarity | Batch cosine: 2 resumes  –  mean=0.0190  max=0.0295  min=0.0084
+2026-04-30 00:49:49 | DEBUG    | ranking.scoring | Skills: matched=1 / required=4  → score=0.2500
+2026-04-30 00:49:49 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-30 00:49:49 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.250  exp=1.000  edu=1.000  → weighted=0.6625
+2026-04-30 00:49:49 | DEBUG    | ranking.scoring | Skills: matched=1 / required=4  → score=0.2500
+2026-04-30 00:49:49 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-30 00:49:49 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.250  exp=1.000  edu=1.000  → weighted=0.6625
+2026-04-30 00:49:49 | INFO     | ranking.ranker | Rank  1 | fd0fb912859141e595ea308a178959 | cosine=0.029  weighted=0.662  final=0.3460
+2026-04-30 00:49:49 | INFO     | ranking.ranker | Rank  2 | edfbc028a05a46f9a48237e045eaba | cosine=0.008  weighted=0.662  final=0.3355
+2026-04-30 00:51:27 | INFO     | ingestion | Ingesting 'e383816c51ce41a8a9f544a7134a034d.pdf'  (format=pdf)
+2026-04-30 00:51:27 | INFO     | ingestion |   → pages=1  words=371  chars=2896
+2026-04-30 00:51:27 | DEBUG    | preprocessing | preprocess: raw_tokens=453  after_filter=311  lemmatised=311
+2026-04-30 00:51:27 | INFO     | ner.model | NER extract done – name='LAVANYA SOOD'  skills=12  experience=13  education=0
+2026-04-30 00:51:27 | INFO     | ingestion | Ingesting '3b1c6467bd5244f8bc4f1d84b49c6400.docx'  (format=docx)
+2026-04-30 00:51:27 | INFO     | ingestion |   → pages=1  words=354  chars=2681
+2026-04-30 00:51:27 | DEBUG    | preprocessing | preprocess: raw_tokens=423  after_filter=288  lemmatised=288
+2026-04-30 00:51:27 | INFO     | ner.model | NER extract done – name='Emily Chen
+Email'  skills=17  experience=21  education=0
+2026-04-30 00:51:27 | INFO     | ingestion | Ingesting '450c719436a641e0b19535ed6ddc638f.docx'  (format=docx)
+2026-04-30 00:51:27 | INFO     | ingestion |   → pages=1  words=475  chars=3619
+2026-04-30 00:51:27 | DEBUG    | preprocessing | preprocess: raw_tokens=601  after_filter=386  lemmatised=386
+2026-04-30 00:51:27 | INFO     | ner.model | NER extract done – name='John Smith'  skills=19  experience=26  education=0
+2026-04-30 00:51:27 | INFO     | ingestion | Ingesting '01b47e97a17c4705ac4edb1d9fce41f3.docx'  (format=docx)
+2026-04-30 00:51:27 | INFO     | ingestion |   → pages=1  words=376  chars=2909
+2026-04-30 00:51:27 | DEBUG    | preprocessing | preprocess: raw_tokens=460  after_filter=309  lemmatised=309
+2026-04-30 00:51:27 | INFO     | ner.model | NER extract done – name='Jane Doe
+Email'  skills=23  experience=14  education=0
+2026-04-30 00:51:27 | INFO     | ingestion | Ingesting 'a61ede5b428e44328ba2ea7040a113d8.docx'  (format=docx)
+2026-04-30 00:51:27 | INFO     | ingestion |   → pages=1  words=394  chars=2944
+2026-04-30 00:51:27 | DEBUG    | preprocessing | preprocess: raw_tokens=465  after_filter=303  lemmatised=303
+2026-04-30 00:51:27 | INFO     | ner.model | NER extract done – name='Michael Jones'  skills=20  experience=12  education=0
+2026-04-30 00:51:27 | INFO     | ranking.ranker | Computing cosine similarities for 5 candidates …
+2026-04-30 00:51:27 | INFO     | ranking.similarity | Batch cosine: 5 resumes  –  mean=0.0136  max=0.0255  min=0.0000
+2026-04-30 00:51:27 | DEBUG    | ranking.scoring | Skills: matched=1 / required=4  → score=0.2500
+2026-04-30 00:51:27 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-30 00:51:27 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.250  exp=1.000  edu=1.000  → weighted=0.6625
+2026-04-30 00:51:27 | DEBUG    | ranking.scoring | Skills: matched=2 / required=4  → score=0.5000
+2026-04-30 00:51:27 | DEBUG    | ranking.scoring | Education: cand_level=3  req_level=2  → score=1.0
+2026-04-30 00:51:27 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.500  exp=1.000  edu=1.000  → weighted=0.7750
+2026-04-30 00:51:27 | DEBUG    | ranking.scoring | Skills: matched=1 / required=4  → score=0.2500
+2026-04-30 00:51:27 | DEBUG    | ranking.scoring | Education: cand_level=2  req_level=2  → score=1.0
+2026-04-30 00:51:27 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.250  exp=1.000  edu=1.000  → weighted=0.6625
+2026-04-30 00:51:27 | DEBUG    | ranking.scoring | Skills: matched=2 / required=4  → score=0.5000
+2026-04-30 00:51:27 | DEBUG    | ranking.scoring | Education: cand_level=3  req_level=2  → score=1.0
+2026-04-30 00:51:27 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.500  exp=1.000  edu=1.000  → weighted=0.7750
+2026-04-30 00:51:27 | DEBUG    | ranking.scoring | Skills: matched=1 / required=4  → score=0.2500
+2026-04-30 00:51:27 | DEBUG    | ranking.scoring | Education: cand_level=0  req_level=2  → score=0.5
+2026-04-30 00:51:27 | INFO     | ranking.scoring | Weighted score breakdown: skills=0.250  exp=1.000  edu=0.500  → weighted=0.5625
+2026-04-30 00:51:27 | INFO     | ranking.ranker | Rank  1 | 3b1c6467bd5244f8bc4f1d84b49c64 | cosine=0.025  weighted=0.775  final=0.4002
+2026-04-30 00:51:27 | INFO     | ranking.ranker | Rank  2 | 01b47e97a17c4705ac4edb1d9fce41 | cosine=0.018  weighted=0.775  final=0.3965
+2026-04-30 00:51:27 | INFO     | ranking.ranker | Rank  3 | e383816c51ce41a8a9f544a7134a03 | cosine=0.014  weighted=0.662  final=0.3382
+2026-04-30 00:51:27 | INFO     | ranking.ranker | Rank  4 | 450c719436a641e0b19535ed6ddc63 | cosine=0.000  weighted=0.662  final=0.3312
+2026-04-30 00:51:27 | INFO     | ranking.ranker | Rank  5 | a61ede5b428e44328ba2ea7040a113 | cosine=0.011  weighted=0.562  final=0.2865

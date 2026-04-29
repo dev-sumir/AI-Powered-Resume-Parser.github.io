@@ -1,0 +1,27 @@
+{
+  "software_engineer": {
+    "required_skills":    ["Python", "Java", "Kubernetes", "Docker", "AWS", "SQL", "REST APIs"],
+    "required_years":     5,
+    "required_education": "bachelors"
+  },
+  "data_scientist": {
+    "required_skills":    ["Python", "R", "Scikit-learn", "TensorFlow", "SQL", "Pandas", "NumPy"],
+    "required_years":     3,
+    "required_education": "masters"
+  },
+  "marketing_manager": {
+    "required_skills":    ["SEO", "SEM", "Google Analytics", "social media marketing", "CRM"],
+    "required_years":     4,
+    "required_education": "bachelors"
+  },
+  "hr_executive": {
+    "required_skills":    ["recruitment", "onboarding", "HRMS", "payroll", "performance management"],
+    "required_years":     2,
+    "required_education": "bachelors"
+  },
+  "finance_analyst": {
+    "required_skills":    ["financial modelling", "Excel", "PowerBI", "SQL", "budgeting", "forecasting"],
+    "required_years":     3,
+    "required_education": "bachelors"
+  }
+}

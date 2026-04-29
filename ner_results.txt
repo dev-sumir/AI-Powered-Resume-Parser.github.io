@@ -1,0 +1,29 @@
+
+╔════════════════════════════════════════════════════════════════════╗
+║      AI Resume Parsing & Candidate Ranking System – Evaluation     ║
+║                  Run timestamp: 2026-04-29 23:57:13                ║
+╚════════════════════════════════════════════════════════════════════╝
+
+========================================================================
+  NER Evaluation Results
+========================================================================
+Entity                Precision     Recall         F1    Support
+-------------------- ---------- ---------- ---------- ----------
+PERSON                   0.3333     1.0000     0.5000          2
+CONTACT                  0.0000     0.0000     0.0000          4
+EDUCATION                0.0000     0.0000     0.0000          4
+EXPERIENCE               0.0000     0.0000     0.0000          6
+SKILLS                   0.0000     0.0000     0.0000          8
+CERTIFICATIONS           0.0000     0.0000     0.0000          2
+-------------------- ---------- ---------- ---------- ----------
+weighted_avg             0.3333     0.0769     0.1250         26
+========================================================================
+
+
+[NER] No results to display.
+
+[Ranking] No results to display.
+
+  ✓  Results saved to: C:\Users\Sumir\Desktop\research paper\system\results\metrics.xlsx
+  ✓  Evaluation complete.
+

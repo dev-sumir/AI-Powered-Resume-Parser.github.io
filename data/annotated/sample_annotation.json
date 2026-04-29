@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Jane Smith\njane.smith@email.com | +1-555-0101\n\nEDUCATION\nMaster of Science in Computer Science, Stanford University, 2019\n\nEXPERIENCE\nSenior Software Engineer, Google LLC, 2019-2024 (5 years)\nSoftware Engineer, Meta Platforms, 2017-2019 (2 years)\n\nSKILLS\nPython, Java, Kubernetes, Docker, AWS, Machine Learning, TensorFlow, SQL\n\nCERTIFICATIONS\nAWS Certified Solutions Architect",
+    "entities": [
+      {"start": 0,   "end": 10,  "label": "PERSON",  "text": "Jane Smith"},
+      {"start": 11,  "end": 32,  "label": "CONTACT", "text": "jane.smith@email.com"},
+      {"start": 36,  "end": 49,  "label": "CONTACT", "text": "+1-555-0101"},
+      {"start": 62,  "end": 106, "label": "EDUCATION","text": "Master of Science in Computer Science"},
+      {"start": 108, "end": 124, "label": "EDUCATION","text": "Stanford University"},
+      {"start": 149, "end": 175, "label": "EXPERIENCE","text": "Senior Software Engineer"},
+      {"start": 177, "end": 187, "label": "EXPERIENCE","text": "Google LLC"},
+      {"start": 230, "end": 247, "label": "EXPERIENCE","text": "Software Engineer"},
+      {"start": 249, "end": 263, "label": "EXPERIENCE","text": "Meta Platforms"},
+      {"start": 287, "end": 293, "label": "SKILLS",  "text": "Python"},
+      {"start": 295, "end": 299, "label": "SKILLS",  "text": "Java"},
+      {"start": 301, "end": 311, "label": "SKILLS",  "text": "Kubernetes"},
+      {"start": 313, "end": 319, "label": "SKILLS",  "text": "Docker"},
+      {"start": 321, "end": 324, "label": "SKILLS",  "text": "AWS"},
+      {"start": 378, "end": 408, "label": "CERTIFICATIONS", "text": "AWS Certified Solutions Architect"}
+    ]
+  },
+  {
+    "text": "Raj Patel\nraj.patel@ml.io | +91-9876543210\n\nEDUCATION\nBachelor of Technology in Data Science, IIT Bombay, 2021\n\nEXPERIENCE\nData Scientist, Infosys Ltd, 2021-2024 (3 years)\n\nSKILLS\nPython, R, Scikit-learn, Pandas, NumPy, SQL, Tableau, Deep Learning\n\nCERTIFICATIONS\nGoogle Professional Data Engineer",
+    "entities": [
+      {"start": 0,   "end": 9,   "label": "PERSON",  "text": "Raj Patel"},
+      {"start": 10,  "end": 26,  "label": "CONTACT", "text": "raj.patel@ml.io"},
+      {"start": 29,  "end": 44,  "label": "CONTACT", "text": "+91-9876543210"},
+      {"start": 57,  "end": 96,  "label": "EDUCATION","text": "Bachelor of Technology in Data Science"},
+      {"start": 98,  "end": 109, "label": "EDUCATION","text": "IIT Bombay"},
+      {"start": 126, "end": 140, "label": "EXPERIENCE","text": "Data Scientist"},
+      {"start": 142, "end": 154, "label": "EXPERIENCE","text": "Infosys Ltd"},
+      {"start": 182, "end": 188, "label": "SKILLS",  "text": "Python"},
+      {"start": 190, "end": 191, "label": "SKILLS",  "text": "R"},
+      {"start": 193, "end": 205, "label": "SKILLS",  "text": "Scikit-learn"},
+      {"start": 249, "end": 281, "label": "CERTIFICATIONS", "text": "Google Professional Data Engineer"}
+    ]
+  }
+]

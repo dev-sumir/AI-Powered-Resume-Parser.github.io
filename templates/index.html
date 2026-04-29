@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="AI-powered Resume Parsing and Candidate Ranking System – analyse and rank resumes against job descriptions using NLP and machine learning."/>
+  <title>ResumeAI – Intelligent Candidate Ranking System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════════════  HEADER  ═══════════════════════════════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-icon">⚡</span>
+      <span class="logo-text">Resume<span class="accent">AI</span></span>
+    </div>
+    <nav class="header-nav">
+      <a href="#analyze-section"  class="nav-link">Analyse</a>
+      <a href="#rank-section"     class="nav-link">Rank</a>
+      <a href="#results-section"  class="nav-link">Results</a>
+    </nav>
+    <span class="badge">Research System</span>
+  </div>
+</header>
+
+<!-- ═══════════════════════════  HERO  ══════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-glow"></div>
+  <div class="container">
+    <h1 class="hero-title">
+      AI-Powered<br/>
+      <span class="gradient-text">Resume Intelligence</span>
+    </h1>
+    <p class="hero-sub">
+      Parse resumes · Extract entities · Score & rank candidates<br/>
+      using NLP, spaCy NER, TF-IDF &amp; weighted relevance scoring.
+    </p>
+    <div class="hero-chips">
+      <span class="chip">spaCy NER</span>
+      <span class="chip">TF-IDF Cosine</span>
+      <span class="chip">BERT-based</span>
+      <span class="chip">NDCG Evaluation</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════  SINGLE RESUME ANALYSIS  ════════════════════════════════ -->
+<section class="section" id="analyze-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Feature 1–4</span>
+      <h2>Single Resume Analysis</h2>
+      <p>Upload one resume and paste a job description to get a full match breakdown.</p>
+    </div>
+
+    <div class="two-col">
+      <!-- LEFT: Inputs -->
+      <div class="card">
+        <h3 class="card-title">📄 Resume &amp; Job Description</h3>
+
+        <div class="drop-zone" id="single-drop">
+          <input type="file" id="single-file" accept=".pdf,.docx,.txt" hidden/>
+          <div class="drop-icon">📂</div>
+          <p class="drop-text">Drop PDF / DOCX / TXT here</p>
+          <button class="btn-ghost" onclick="document.getElementById('single-file').click()">Browse File</button>
+          <div class="file-badge" id="single-file-name" style="display:none"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="jd-text">Job Description</label>
+          <textarea id="jd-text" rows="6" placeholder="Paste the full job description here…"></textarea>
+        </div>
+
+        <div class="three-col">
+          <div class="form-group">
+            <label for="req-skills">Required Skills <small>(comma separated)</small></label>
+            <input type="text" id="req-skills" placeholder="Python, SQL, ML…"/>
+          </div>
+          <div class="form-group">
+            <label for="req-years">Years Exp.</label>
+            <input type="number" id="req-years" min="0" max="30" step="0.5" placeholder="3"/>
+          </div>
+          <div class="form-group">
+            <label for="req-edu">Min. Education</label>
+            <select id="req-edu">
+              <option value="bachelors">Bachelors</option>
+              <option value="masters">Masters</option>
+              <option value="phd">PhD</option>
+              <option value="diploma">Diploma</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="btn-primary" id="analyze-btn" onclick="analyzeResume()">
+          <span class="btn-icon">🔍</span> Analyse Resume
+        </button>
+      </div>
+
+      <!-- RIGHT: Results -->
+      <div class="card results-card" id="single-results" style="display:none">
+        <h3 class="card-title">📊 Match Results</h3>
+
+        <!-- Candidate profile -->
+        <div class="profile-grid" id="profile-grid"></div>
+
+        <!-- Score breakdown -->
+        <div class="score-section">
+          <div class="final-score-ring" id="final-ring">
+            <svg viewBox="0 0 120 120">
+              <circle class="ring-bg"  cx="60" cy="60" r="52" />
+              <circle class="ring-val" cx="60" cy="60" r="52" id="ring-circle"/>
+            </svg>
+            <div class="ring-label">
+              <span id="ring-pct">0%</span>
+              <small>Match</small>
+            </div>
+          </div>
+
+          <div class="bars">
+            <div class="bar-row"><span>Cosine Similarity</span><div class="bar-track"><div class="bar-fill cosine" id="bar-cosine"></div></div><span id="val-cosine">0%</span></div>
+            <div class="bar-row"><span>Skills Match</span>    <div class="bar-track"><div class="bar-fill skills"  id="bar-skills"></div></div><span id="val-skills">0%</span></div>
+            <div class="bar-row"><span>Experience</span>      <div class="bar-track"><div class="bar-fill exp"     id="bar-exp"></div></div><span id="val-exp">0%</span></div>
+            <div class="bar-row"><span>Education</span>       <div class="bar-track"><div class="bar-fill edu"     id="bar-edu"></div></div><span id="val-edu">0%</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Loader -->
+      <div class="card loader-card" id="single-loader" style="display:none">
+        <div class="loader"></div>
+        <p>Parsing resume · Running NER · Computing scores…</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════  MULTI-RESUME RANKING  ══════════════════════════════════ -->
+<section class="section alt-bg" id="rank-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Feature 4c</span>
+      <h2>Comparative Candidate Ranking</h2>
+      <p>Upload multiple resumes to get a side-by-side ranked comparison table.</p>
+    </div>
+
+    <div class="card">
+      <div class="multi-top">
+        <div class="drop-zone multi-drop" id="multi-drop">
+          <input type="file" id="multi-files" accept=".pdf,.docx,.txt" multiple hidden/>
+          <div class="drop-icon">📂</div>
+          <p class="drop-text">Drop multiple resumes here</p>
+          <button class="btn-ghost" onclick="document.getElementById('multi-files').click()">Browse Files</button>
+          <div id="multi-file-list" class="file-list"></div>
+        </div>
+
+        <div class="multi-jd">
+          <div class="form-group">
+            <label for="rank-jd-text">Job Description</label>
+            <textarea id="rank-jd-text" rows="5" placeholder="Paste job description…"></textarea>
+          </div>
+          <div class="two-inline">
+            <div class="form-group">
+              <label for="rank-skills">Required Skills</label>
+              <input type="text" id="rank-skills" placeholder="Python, SQL, ML…"/>
+            </div>
+            <div class="form-group">
+              <label for="rank-years">Years Exp.</label>
+              <input type="number" id="rank-years" min="0" step="0.5" placeholder="3"/>
+            </div>
+          </div>
+          <select id="rank-edu" class="full-select">
+            <option value="bachelors">Bachelors</option>
+            <option value="masters">Masters</option>
+            <option value="phd">PhD</option>
+            <option value="diploma">Diploma</option>
+          </select>
+          <button class="btn-primary mt" id="rank-btn" onclick="rankResumes()">
+            <span class="btn-icon">🏆</span> Rank Candidates
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ranking table -->
+    <div id="rank-loader" style="display:none" class="center-loader">
+      <div class="loader"></div><p>Ranking candidates…</p>
+    </div>
+    <div id="rank-results" style="display:none"></div>
+  </div>
+</section>
+
+<!-- ═══════════════  RESULTS / METRICS  ════════════════════════════════════ -->
+<section class="section" id="results-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Feature 5–7</span>
+      <h2>Research Metrics Dashboard</h2>
+      <p>Run the evaluation suite from your terminal to populate this section.</p>
+    </div>
+    <div class="metrics-info card">
+      <h3>📋 How to run evaluations</h3>
+      <div class="code-block">
+        <pre><code># Run all evaluations
+python run_evaluation.py --all
+
+# NER only
+python run_evaluation.py --ner
+
+# Ranking only
+python run_evaluation.py --ranking
+
+# Train custom NER model
+python -m ner.trainer</code></pre>
+      </div>
+      <p>Results are automatically saved to <code>results/metrics.xlsx</code></p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════  FOOTER  ════════════════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="container">
+    <p>ResumeAI – Research System &nbsp;|&nbsp; Built with spaCy · scikit-learn · Flask &nbsp;|&nbsp; 2024</p>
+  </div>
+</footer>
+
+<!-- ═══════════════  TOAST  ════════════════════════════════════════════════ -->
+<div id="toast" class="toast" aria-live="polite"></div>
+
+<script src="/static/main.js"></script>
+</body>
+</html>

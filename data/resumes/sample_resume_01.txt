@@ -1,0 +1,27 @@
+Jane Smith
+jane.smith@email.com | +1-555-0101
+
+SUMMARY
+Experienced Software Engineer with 5 years of experience in backend development, cloud infrastructure, and distributed systems.
+
+EDUCATION
+Master of Science in Computer Science, Stanford University, 2019
+Bachelor of Engineering, UC Berkeley, 2017
+
+EXPERIENCE
+Senior Software Engineer, Google LLC, 2021 - 2024 (3 years)
+- Designed microservices architecture on AWS (EKS, Lambda, RDS)
+- Led code reviews and mentored 4 junior engineers
+- Implemented REST APIs serving 10M+ daily requests
+
+Software Engineer, Meta Platforms, 2019 - 2021 (2 years)
+- Built scalable data pipelines using Apache Spark
+- Improved system reliability to 99.99% uptime
+
+SKILLS
+Python, Java, JavaScript, Kubernetes, Docker, AWS, GCP, SQL, PostgreSQL, Redis,
+REST APIs, Microservices, Terraform, Git, Agile, Scrum
+
+CERTIFICATIONS
+AWS Certified Solutions Architect – Associate
+Google Cloud Professional Cloud Architect

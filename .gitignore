@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env
+
+# MacOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Data and results (optional, but usually good to ignore large data files, let me keep data if it's small, let me just ignore large csv/model files)
+*.pth
+*.pt
+*.onnx
+
+# we'll keep data/ because it might be sample data needed for the paper, but we'll ignore python cache

@@ -1,0 +1,54 @@
+/* ═══════════════════════════════════════════════════════════
+   index.css – ResumeAI global styles
+   Dark glassmorphism design system
+   ═══════════════════════════════════════════════════════════ */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:        #080a14;
+  --bg2:       #0e1020;
+  --surface:   rgba(255,255,255,0.04);
+  --surface-h: rgba(255,255,255,0.07);
+  --border:    rgba(255,255,255,0.08);
+  --border-h:  rgba(108,99,255,0.45);
+  --accent:    #6c63ff;
+  --accent2:   #00d2c6;
+  --gold:      #f5a623;
+  --danger:    #ff5e57;
+  --warn:      #ffb347;
+  --success:   #00c98b;
+  --text:      #e8eaf2;
+  --muted:     #6b7094;
+  --radius:    14px;
+  --font:      'Inter', system-ui, sans-serif;
+}
+
+html  { scroll-behavior: smooth; }
+body  {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar       { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: rgba(108,99,255,0.4); border-radius: 3px; }
+
+/* ── Utilities ─────────────────────────────────────────────────────────────── */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.section   { padding: 80px 0; }
+.alt-bg    { background: var(--bg2); }
+.gradient-text {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Animated gradient border on focus */
+.glow-border:focus-within {
+  box-shadow: 0 0 0 2px rgba(108,99,255,0.4);
+}

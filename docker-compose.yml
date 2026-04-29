@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  label-studio:
+    image: heartexlabs/label-studio:latest
+    container_name: resume_label_studio
+    ports:
+      - "8080:8080"
+    environment:
+      - LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED=true
+      - LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT=/label-studio/data/tasks
+    volumes:
+      # Persistent Label Studio data (DB, settings, annotations)
+      - label_studio_data:/label-studio/data
+      # Mount your task JSON files so LS can read them directly
+      - ./data/label_studio:/label-studio/data/tasks:ro
+      # Mount annotated output dir (writable) — for future use
+      - ./data/annotated:/label-studio/data/annotated
+    restart: unless-stopped
+
+volumes:
+  label_studio_data:
